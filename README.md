@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Araceli%20Fradejas%20Mu%C3%B1oz&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Builder%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Digital%20Transformation%20%C2%B7%20Madrid%20%F0%9F%87%AA%F0%9F%87%B8&descAlignY=55&descSize=16" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Araceli%20Fradejas%20Mu%C3%B1oz&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Builder%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Digital%20Transformation%20%C2%B7%20Madrid%20%F0%9F%87%AA%F0%9F%87%B8&descAlignY=55&descSize=16" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/araceli-fradejas-munoz-transformaciondigital/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/AraceliFradejas)
@@ -10,6 +10,10 @@
 
 *"If I quit now, they win."*
 
+![Public repos](https://img.shields.io/badge/public_repos-34-8E75B2?style=flat-square)
+![Live demos](https://img.shields.io/badge/live_demos-8-2EAD33?style=flat-square)
+![Languages](https://img.shields.io/badge/docs-ES_·_EN_·_DE-0A66C2?style=flat-square)
+
 </div>
 
 ---
@@ -18,7 +22,7 @@
 
 I work where **business meets technology**. I take real processes apart, understand where they break, and rebuild them with AI, automation and well-crafted software.
 
-I'm a digital transformation professional at **Línea Directa**, and over the last two years I've turned that business perspective into hands-on engineering: from Power Platform agents and generative AI pipelines to full-stack JavaScript applications with tests, accessibility checks and production deployments.
+I'm a digital transformation professional at **Línea Directa**, and over the last two years I've turned that business perspective into hands-on engineering: from Power Platform agents and generative AI pipelines to full-stack React applications with role-based access, tests, accessibility checks and production deployments.
 
 I learn by building — and I document what I build. Most repositories here include a technical report (`MEMORIA.md`), bilingual documentation, real screenshots and an honest record of what was tested and what wasn't.
 
@@ -47,12 +51,30 @@ flowchart LR
     E --> F[Explain and learn]
 ```
 
+### [KelseTS Maison](https://github.com/AraceliFradejas/BigSchool-TFM_KelseTSMaison) · *BigSchool master's final project*
+
+A fictional ES/EN fashion, accessories and beauty boutique: collections with search, size and price filters, sorting and pagination, product variants, favourites, demonstration checkout and a Team area. Functional local version; public deployment and final presentation are pending.
+
+`React` `Node.js` `Express` `SQLite` `i18n`
+
 ---
 
 ## ⭐ Flagship projects
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### 🏎️ [KelseTS Cars](https://github.com/AraceliFradejas/RTC-PROYECTO13-FULL-STACK-REACT)
+Full-stack luxury dealership network and my **Rock The Code final project**. **148 vehicles** with predictive search and filters, four dealerships and four workshops on a Leaflet map, and an appointment workflow connecting **customers, Team and partner workshops**. Admin photo uploads to Cloudinary, in-app messaging, Mailtrap email samples and ES/EN switching without losing the session.
+
+Verified with **51 automated tests**, **171 Insomnia assertions** across 76 requests and **101 HTTP checks** in production. Read-only DEMO accounts for every role.
+
+`React` `React Router` `Express` `MongoDB Atlas` `JWT` `Zod` `Cloudinary` `Leaflet` `Vitest` `Supertest`
+
+[**Live demo →**](https://kelsets-cars.vercel.app)
+
+</td>
 <td width="50%" valign="top">
 
 ### 🛸 [The X-Files · Case Archive](https://github.com/AraceliFradejas/RTC-PROYECTO11-REACT-BASIC)
@@ -63,6 +85,8 @@ Full-stack React archive of **218 episodes across 11 seasons**, imported from TM
 [**Live demo →**](https://xfiles-archive.vercel.app/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🖋️ [The Tortured Poets Challenge](https://github.com/AraceliFradejas/RTC-PROYECTO12-REACT-AVANZADO)
@@ -73,8 +97,6 @@ Taylor Swift or Shakespeare? A literary game in three chapters with timed mode, 
 [**Live demo →**](https://the-poets-archive.vercel.app)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🤖 [Customer Feedback GenAI Suite](https://github.com/AraceliFradejas/Capstone-Project---Desarrollador10X-IIA---Araceli-Fradejas)
@@ -83,7 +105,9 @@ End-to-end generative AI solution for automated customer feedback analysis: an O
 `OpenAI` `Gemini` `LangChain` `RAG` `Gradio` `Streamlit` `ReportLab`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🏉 [KelseTS Talks · Full-Stack Events Platform](https://github.com/AraceliFradejas/RTC-PROYECTO10-FULL-STACK-JAVASCRIPT)
 Events platform where attendees register, book and cancel seats, and organisers create their own experiences. Bilingual agenda with 12 talks, idempotent seeding, accent-insensitive search across translations, authentication and Cloudinary uploads.
@@ -96,6 +120,23 @@ Events platform where attendees register, book and cancel seats, and organisers 
 
 ---
 
+## 🌌 Universo KelseTS
+
+Many of my projects share one fictional brand — **KelseTS** — inspired by music, sport and pop culture. Each new project picks up the story where the last one left off, so the portfolio reads as one connected universe rather than isolated exercises.
+
+```mermaid
+flowchart LR
+    A[Business School<br/>landing] --> B[KelseTS Talks<br/>events platform]
+    B --> C[KelseTS Cars<br/>dealership network]
+    C --> D[KelseTS Maison<br/>boutique]
+```
+
+[Business School landing](https://github.com/AraceliFradejas/KelseTsBusinessSchoolLanding) · [KelseTS Talks](https://github.com/AraceliFradejas/RTC-PROYECTO10-FULL-STACK-JAVASCRIPT) · [KelseTS Cars](https://github.com/AraceliFradejas/RTC-PROYECTO13-FULL-STACK-REACT) · [KelseTS Maison](https://github.com/AraceliFradejas/BigSchool-TFM_KelseTSMaison)
+
+<sub>KelseTS is a fictional brand created for educational and portfolio purposes, with no affiliation to any celebrity, team or company.</sub>
+
+---
+
 ## 🗂️ All projects
 
 ### 🤖 AI, GenAI & Agents
@@ -105,6 +146,7 @@ Events platform where attendees register, book and cancel seats, and organisers 
 | [**tAilorCode**](https://github.com/AraceliFradejas/tailorcode-gemma-developer-agent) | Python debugging skill and interactive learning lab with before/after examples and runnable tests. [Live](https://tailorcode-corrige-y-aprende.streamlit.app/) | `Python` `Streamlit` `Skills` |
 | [**Customer Feedback GenAI Suite**](https://github.com/AraceliFradejas/Capstone-Project---Desarrollador10X-IIA---Araceli-Fradejas) | Feedback analysis, agent-facing app and executive dashboard with PDF reports. | `OpenAI` `Gemini` `LangChain` `Streamlit` `Gradio` |
 | [**Google × Kaggle GenAI Capstone**](https://github.com/AraceliFradejas/Kaggle-Google-Capstone-Project) | Capstone notebook and deliverables from the GenAI Intensive Course (2025 Q1). | `Python` `Gemini` `Jupyter` |
+| [**Google × Kaggle Capstone · Extras**](https://github.com/AraceliFradejas/GenAI-Google-Kaggle-Capstone-Project) | Complementary experiments and variants that didn't fit in a single notebook. | `Python` `GenAI` `Jupyter` |
 
 ### ⚡ Microsoft Power Platform & Copilot Studio
 
@@ -113,15 +155,24 @@ Events platform where attendees register, book and cancel seats, and organisers 
 | [**Autonomous Agents**](https://github.com/AraceliFradejas/Power-Up-challenge-Autonomous-Agents-v1.0) | Agents that validate business logic and NIFs, generate JSON and produce PDFs. [Behind the scenes on Medium](https://medium.com/@araceli.fradejas/from-flow-errors-to-love-story-my-final-challenge-at-microsoft-power-up-49f7d2de1521). | `Copilot Studio` `Power Automate` |
 | [**Conversational Agents**](https://github.com/AraceliFradejas/Power-Up-challenge-Conversational-Agents-v1.0) | Conversational assistant that generates software requirements on demand. | `Copilot Studio` |
 | [**End-to-end Power Platform Solution**](https://github.com/AraceliFradejas/Power-Up-Challenge-Power-Up-Challenge-v1.0) | Dataverse, Canvas and Model-driven apps, Power Automate flows and Power BI reporting. | `Dataverse` `Power Apps` `Power BI` |
+| [**KelseTS Copilot Studio landing**](https://github.com/AraceliFradejas/KELSETSlanding) | Landing page built for the Copilot Studio exercise of Microsoft Power Up. | `JavaScript` `Copilot Studio` |
 
 ### ⚛️ React & Full-Stack
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**KelseTS Maison**](https://github.com/AraceliFradejas/BigSchool-TFM_KelseTSMaison) | Fictional ES/EN boutique with variants, favourites, demonstration orders and Team management. Functional local version; public deployment and final presentation pending. | `React` `Node.js` `Express` `SQLite` |
+| [**KelseTS Cars**](https://github.com/AraceliFradejas/RTC-PROYECTO13-FULL-STACK-REACT) | Luxury dealership network with three roles, appointments, maps, uploads and DEMO accounts. [Live](https://kelsets-cars.vercel.app) | `React` `Express` `MongoDB` `Leaflet` |
+| [**KelseTS Maison**](https://github.com/AraceliFradejas/BigSchool-TFM_KelseTSMaison) | Fictional ES/EN boutique with variants, favourites, demonstration orders and Team management. Deployment pending. | `React` `Node.js` `Express` `SQLite` |
 | [**The Tortured Poets Challenge**](https://github.com/AraceliFradejas/RTC-PROYECTO12-REACT-AVANZADO) | Accessible literary game with prerendering, E2E and a11y tests. [Live](https://the-poets-archive.vercel.app) | `React` `Vitest` `Playwright` |
 | [**The X-Files · Case Archive**](https://github.com/AraceliFradejas/RTC-PROYECTO11-REACT-BASIC) | Trilingual episode archive with own API and real data. [Live](https://xfiles-archive.vercel.app/) | `React` `Express` `MongoDB` |
 | [**KelseTS Talks**](https://github.com/AraceliFradejas/RTC-PROYECTO10-FULL-STACK-JAVASCRIPT) | Full-stack events platform with auth, bookings and uploads. | `Node.js` `MongoDB` `Cloudinary` |
+
+### 🧪 React practice
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**Forma · React Hook Form**](https://github.com/AraceliFradejas/ejercicioES7--hook-form) | Form handling and validation practice with React Hook Form. | `React` `React Hook Form` `Vite` |
+| [**React Router practice**](https://github.com/AraceliFradejas/ejerciciosES7-reactrouter) | Routes, dynamic parameters and not-found handling. | `React` `React Router` `Vite` |
 | [**React Hooks · Rick and Morty**](https://github.com/AraceliFradejas/ejerciciosES7-hooksreact) | Hooks practice: data fetching, props and independent card state. | `React` `Vite` |
 
 ### 🧩 Backend, APIs & Web Scraping
@@ -140,6 +191,7 @@ Events platform where attendees register, book and cancel seats, and organisers 
 | [**Games Hub**](https://github.com/AraceliFradejas/RTC-PROYECTO5-GAMES-HUB) | Three modular browser games with persistent scores. [Live](https://rtc-proyecto-5-games-hub.vercel.app/) | `Vite` `JavaScript` |
 | [**AFM Portfolio**](https://github.com/AraceliFradejas/RTC-PROYECTO4-PORTFOLIO) | Bilingual component-based portfolio. [Live](https://rtc-proyecto4-portfolio.vercel.app/) | `Vite` `JavaScript` |
 | [**AFM Inspiration**](https://github.com/AraceliFradejas/Proyecto-RTC-PROYECTO-PINTEREST-ASYNC) | Pinterest-style gallery with async search on the Unsplash API. [Live](https://proyecto-rtc-proyecto-pinterest-asy.vercel.app/) | `Vite` `Unsplash API` |
+| [**Modern JavaScript · ES6+**](https://github.com/AraceliFradejas/ejercicios-es6) | 15 hands-on ES6 exercises with scripts to run and audit each one. | `JavaScript` `Node.js` |
 
 ### 📊 Data & BI
 
@@ -147,9 +199,7 @@ Events platform where attendees register, book and cancel seats, and organisers 
 |---|---|---|
 | [**Master The Power · Power BI**](https://github.com/AraceliFradejas/MasterThePower_PBI-ejercicios-y-retos_AraceliFradejasMu-oz) | Advanced data visualisation challenges and dashboards. | `Power BI` `DAX` |
 
-<details>
-<summary><b>🌱 Early projects</b></summary>
-<br>
+**🌱 Early projects**
 
 | Project | Notes |
 |---|---|
@@ -158,16 +208,15 @@ Events platform where attendees register, book and cancel seats, and organisers 
 | [Oniria](https://github.com/AraceliFradejas/oniria) | Creative, immersive landing page experiment. |
 | [Landing Page 1](https://github.com/AraceliFradejas/Proyecto-LANDING-PAGE-1) | My first layout and front-end design project. |
 
-</details>
-
 ---
 
 ## 🛠️ How I work
 
 - **Evidence over claims** — every project documents what was tested, how, and what remains pending.
-- **Testing where it matters** — Vitest, Playwright, axe-core, `node:test` and Supertest.
+- **Testing where it matters** — Vitest, Playwright, axe-core, `node:test`, Supertest and Insomnia collections.
 - **Accessibility by default** — semantic HTML, keyboard navigation, focus management and reduced motion.
 - **Multilingual from day one** — ES/EN interfaces and documentation; ES/EN/DE when the story calls for it.
+- **Real users, real roles** — authentication, role-based permissions and read-only DEMO accounts so reviewers can try every profile safely.
 - **Secrets hygiene** — `.env.example` templates, private variables and no credentials in Git.
 - **AI-assisted, human-directed** — `AGENTS.md` files that define how AI tools collaborate on my codebases.
 
@@ -189,10 +238,12 @@ Events platform where attendees register, book and cancel seats, and organisers 
 **Frontend**
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=flat-square&logo=gradio&logoColor=white)
 
@@ -200,15 +251,19 @@ Events platform where attendees register, book and cancel seats, and organisers 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 ![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 **Testing & Quality**
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![axe-core](https://img.shields.io/badge/axe--core-663399?style=flat-square&logo=accessibility&logoColor=white)
+![Insomnia](https://img.shields.io/badge/Insomnia-4000BF?style=flat-square&logo=insomnia&logoColor=white)
+![Mailtrap](https://img.shields.io/badge/Mailtrap-22D172?style=flat-square&logo=maildotru&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
 ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
 
@@ -228,7 +283,8 @@ Events platform where attendees register, book and cancel seats, and organisers 
 
 ## 🎓 Learning path
 
-- **Rock The Code** · The Power Tech School — Full-stack master: web design, backend (Node, MongoDB, REST APIs), full-stack JavaScript and React.
+- **BigSchool** · Master's programme — final project: KelseTS Maison *(in progress)*.
+- **Rock The Code** · The Power Tech School — Full-stack master: web design, backend (Node, MongoDB, REST APIs), full-stack JavaScript and React. Final project: KelseTS Cars.
 - **Desarrollador 10X** · Instituto de Inteligencia Artificial — Generative AI applications (April 2025).
 - **GenAI Intensive Course** · Google × Kaggle (2025 Q1).
 - **Microsoft Power Up** — Power Platform, Copilot Studio and autonomous agents.
@@ -240,6 +296,7 @@ Events platform where attendees register, book and cancel seats, and organisers 
 
 - **Debugging and learning** — developing tAilorCode's reusable skill and interactive Python repair lab.
 - **Skill evaluation** — documenting reproducible repairs and exploratory with/without-skill comparisons, with explicit evidence and limits.
+- **Shipping Maison** — taking KelseTS Maison from a working local version to a public deployment.
 - **LLM comparisons** — OpenAI vs Gemini vs local models (Ollama) on real business use cases.
 - **RAG & semantic search** — LangChain pipelines and vector databases.
 
@@ -251,7 +308,7 @@ Events platform where attendees register, book and cancel seats, and organisers 
 [![Read my articles](https://img.shields.io/badge/Read_my_articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@araceli.fradejas)
 [![Watch demos](https://img.shields.io/badge/Watch_demos-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aracelifradejasmunoz2758)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
 *Built with ☕, determination and way too many open tabs — from Madrid 🇪🇸*
 
