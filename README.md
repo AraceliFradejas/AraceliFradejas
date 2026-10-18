@@ -26,23 +26,25 @@ I learn by building — and I document what I build. Most repositories here incl
 
 ## 🚀 Now building
 
-### [tAilorCode — Autonomous coding agent powered by Gemma 4](https://github.com/AraceliFradejas/tailorcode-gemma-developer-agent)
+### [tAilorCode · Fix and learn](https://github.com/AraceliFradejas/tailorcode-gemma-developer-agent)
 
-My submission to the **Google – The Gemma 4 Developer Agent Competition** (Google DeepMind × Kaggle). tAilorCode receives a repository issue, explores the codebase, makes a minimal source change, runs targeted tests and returns a verifiable Git patch — evaluated on real-world Python bug fixes and feature requests.
+A **Python debugging skill and an interactive learning lab**: understand a bug, review a focused correction and verify the result with actual tests. The public Streamlit demo offers three guided examples with before/after behaviour and runnable acceptance tests.
 
-It's the natural evolution of my earlier customer-support and autonomous-agent work: instead of resolving a customer incident, the agent resolves a software issue.
+I started tAilorCode as a Gemma developer-agent experiment for a Google × Kaggle competition, then chose to develop it into an independent educational project rather than continue towards a competition submission. The original Gemma run resolved one public FastAPI task; that historical milestone is separate from validation of the current skill and is not a competition score.
 
-`Gemma 4` `Google ADK` `Multi-agent` `Sub-agents` `Kaggle` `Python`
+The skill uses its host assistant's model and tools. Packages are available for **Codex and Claude Code**; guided usage was checked in Codex, while execution inside Claude Code remains untested. The demo uses recorded or prepared corrections; it does not generate new AI responses. An initial exploratory comparison found the same correct patch with and without the skill, with no demonstrated performance advantage.
+
+[**Live learning lab →**](https://tailorcode-corrige-y-aprende.streamlit.app/) · [Project journey and evidence](https://github.com/AraceliFradejas/tailorcode-gemma-developer-agent#readme)
+
+`Python` `Streamlit` `Debugging` `Skills` `Codex` `Claude Code package`
 
 ```mermaid
 flowchart LR
-    A[Issue] --> B[Understand]
-    B --> C[Explore repo]
-    C --> D[Minimal patch]
-    D --> E[Targeted tests]
-    E --> F{Pass?}
-    F -->|Yes| G[Verified patch]
-    F -->|No| C
+    A[Reproduce the bug] --> B[Understand the cause]
+    B --> C[Focused correction]
+    C --> D[Run relevant tests]
+    D --> E[Review evidence and limits]
+    E --> F[Explain and learn]
 ```
 
 ---
@@ -100,7 +102,7 @@ Events platform where attendees register, book and cancel seats, and organisers 
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**tAilorCode**](https://github.com/AraceliFradejas/tailorcode-gemma-developer-agent) | Autonomous coding agent that repairs Python repositories and verifies its patches with tests. | `Gemma 4` `Google ADK` `Python` |
+| [**tAilorCode**](https://github.com/AraceliFradejas/tailorcode-gemma-developer-agent) | Python debugging skill and interactive learning lab with before/after examples and runnable tests. [Live](https://tailorcode-corrige-y-aprende.streamlit.app/) | `Python` `Streamlit` `Skills` |
 | [**Customer Feedback GenAI Suite**](https://github.com/AraceliFradejas/Capstone-Project---Desarrollador10X-IIA---Araceli-Fradejas) | Feedback analysis, agent-facing app and executive dashboard with PDF reports. | `OpenAI` `Gemini` `LangChain` `Streamlit` `Gradio` |
 | [**Google × Kaggle GenAI Capstone**](https://github.com/AraceliFradejas/Kaggle-Google-Capstone-Project) | Capstone notebook and deliverables from the GenAI Intensive Course (2025 Q1). | `Python` `Gemini` `Jupyter` |
 
@@ -116,6 +118,7 @@ Events platform where attendees register, book and cancel seats, and organisers 
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**KelseTS Maison**](https://github.com/AraceliFradejas/BigSchool-TFM_KelseTSMaison) | Fictional ES/EN boutique with variants, favourites, demonstration orders and Team management. Functional local version; public deployment and final presentation pending. | `React` `Node.js` `Express` `SQLite` |
 | [**The Tortured Poets Challenge**](https://github.com/AraceliFradejas/RTC-PROYECTO12-REACT-AVANZADO) | Accessible literary game with prerendering, E2E and a11y tests. [Live](https://the-poets-archive.vercel.app) | `React` `Vitest` `Playwright` |
 | [**The X-Files · Case Archive**](https://github.com/AraceliFradejas/RTC-PROYECTO11-REACT-BASIC) | Trilingual episode archive with own API and real data. [Live](https://xfiles-archive.vercel.app/) | `React` `Express` `MongoDB` |
 | [**KelseTS Talks**](https://github.com/AraceliFradejas/RTC-PROYECTO10-FULL-STACK-JAVASCRIPT) | Full-stack events platform with auth, bookings and uploads. | `Node.js` `MongoDB` `Cloudinary` |
@@ -235,8 +238,8 @@ Events platform where attendees register, book and cancel seats, and organisers 
 
 ## 🔬 In the lab
 
-- **Coding agents** — evaluating Gemma 4 agents on real repository issues with Google ADK.
-- **Agent evaluation** — resolution rate, targeted tests and reproducible offline submissions.
+- **Debugging and learning** — developing tAilorCode's reusable skill and interactive Python repair lab.
+- **Skill evaluation** — documenting reproducible repairs and exploratory with/without-skill comparisons, with explicit evidence and limits.
 - **LLM comparisons** — OpenAI vs Gemini vs local models (Ollama) on real business use cases.
 - **RAG & semantic search** — LangChain pipelines and vector databases.
 
