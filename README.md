@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Araceli%20Fradejas%20Mu%C3%B1oz&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Builder%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Digital%20Transformation%20%C2%B7%20Madrid%20%F0%9F%87%AA%F0%9F%87%B8&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Araceli%20Fradejas%20Mu%C3%B1oz&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Builder%20%C2%B7%20Data%20Science%20%C2%B7%20Full-Stack%20%C2%B7%20Digital%20Transformation%20%C2%B7%20Madrid%20%F0%9F%87%AA%F0%9F%87%B8&descAlignY=55&descSize=16" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/araceli-fradejas-munoz-transformaciondigital/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/AraceliFradejas)
@@ -10,7 +10,7 @@
 
 *"If I quit now, they win."*
 
-![Public repos](https://img.shields.io/badge/public_repos-34-8E75B2?style=flat-square)
+[![Current focus](https://img.shields.io/badge/current_focus-Data_Science_%26_RAG-8E75B2?style=flat-square)](#-now-building)
 ![Live demos](https://img.shields.io/badge/live_demos-8-2EAD33?style=flat-square)
 ![Languages](https://img.shields.io/badge/docs-ES_·_EN_·_DE-0A66C2?style=flat-square)
 
@@ -22,13 +22,36 @@
 
 I work where **business meets technology**. I take real processes apart, understand where they break, and rebuild them with AI, automation and well-crafted software.
 
-I'm a digital transformation professional at **Línea Directa**, and over the last two years I've turned that business perspective into hands-on engineering: from Power Platform agents and generative AI pipelines to full-stack React applications with role-based access, tests, accessibility checks and production deployments.
+I bring **more than 27 years at Línea Directa**, from selling insurance policies to leading strategic projects. Over the last two years I've turned that business perspective into hands-on engineering: from Power Platform agents and generative AI pipelines to full-stack React applications with role-based access, tests, accessibility checks and production deployments.
+
+I am currently applying my **BIG school Master's in Data Science with AI** learning to two motor-insurance-related academic projects: time-series forecasting and evidence-based document retrieval. I use public information only, work in a personal capacity and do not claim employer endorsement.
 
 I learn by building — and I document what I build. Most repositories here include a technical report (`MEMORIA.md`), bilingual documentation, real screenshots and an honest record of what was tested and what wasn't.
 
 ---
 
 ## 🚀 Now building
+
+*I last updated this project status on 29 November 2026.*
+
+### My Data Science with AI master's projects · BIG school
+
+I am currently focusing on two connected projects. I bring my insurance experience to the business questions and use public sources, reproducible calculations and explicit limitations.
+
+| My current project | What I have built | Where I am now |
+|---|---|---|
+| [**1 · Spain vehicle-registration forecast for 2027**](https://github.com/AraceliFradejas/prevision-auto-espana-2027) | I analyse 70 monthly ANFAC reports, harmonise seven propulsion series and compare seasonal baselines, calendar-based Ridge and damped exponential smoothing. I document temporal evaluation, uncertainty and hypothetical insurance scenarios. | I have completed a first technical version, checked 14 tests and prepared a detailed report. I still need my personal review, presentation, video and final submission. |
+| [**2 · Motor-insurance document comparator with RAG**](https://github.com/AraceliFradejas/comparador-seguros-auto-rag) | I ingest five formats, compare BM25, local multilingual E5 embeddings and hybrid retrieval with Qdrant, and generate cited answers with OpenAI and a Gemini fallback. | I have a working command-line prototype, 21 code tests and a controlled 24-call model pilot. I still need comparable document selection, broader end-to-end evaluation and an independent test set. |
+
+**What I have learned from the results:** I do not outperform the seasonal baseline on total-market holdout WAPE in project 1 (7.67% versus 6.03%), even though I improve the propulsion-level error measure. In project 2, vector retrieval alone performs worse on my 14 development questions. I preserve these findings and do not present complexity as proof of improvement.
+
+I forecast **vehicle registrations, not validated policy sales**. I evaluate **public documents, not private insurer data**. I publish bilingual READMEs, real result charts, methods and limitations; I have not deployed these two projects as public web applications.
+
+**Mi foco actual, en castellano:** estoy trabajando en mis dos TFM de Data Science con IA. En el primero he completado una primera versión técnica y prepararé la defensa y la entrega. En el segundo he construido el prototipo RAG y ampliaré su evaluación antes del cierre. Utilizo exclusivamente información pública y conecto ambos proyectos con mi trayectoria profesional.
+
+`Python` `Time series` `Ridge` `statsmodels` `Temporal validation` `Matplotlib` `BM25` `E5 embeddings` `Qdrant` `RAG` `OpenAI` `Gemini` `Mermaid`
+
+### Other projects I continue to develop
 
 ### [tAilorCode · Fix and learn](https://github.com/AraceliFradejas/tailorcode-gemma-developer-agent)
 
@@ -193,7 +216,12 @@ flowchart LR
 | [**AFM Inspiration**](https://github.com/AraceliFradejas/Proyecto-RTC-PROYECTO-PINTEREST-ASYNC) | Pinterest-style gallery with async search on the Unsplash API. [Live](https://proyecto-rtc-proyecto-pinterest-asy.vercel.app/) | `Vite` `Unsplash API` |
 | [**Modern JavaScript · ES6+**](https://github.com/AraceliFradejas/ejercicios-es6) | 15 hands-on ES6 exercises with scripts to run and audit each one. | `JavaScript` `Node.js` |
 
-### 📊 Data & BI
+### 📊 Data Science & BI
+
+| My current master's project | What I do | Stack |
+|---|---|---|
+| [**Spain vehicle-registration forecast · 2027**](https://github.com/AraceliFradejas/prevision-auto-espana-2027) | I forecast monthly registrations by propulsion, evaluate time-based holdouts and explain public-data insurance scenarios. I am preparing my defence and submission. | `Python` `Ridge` `statsmodels` `Matplotlib` |
+| [**Motor-insurance comparator · RAG**](https://github.com/AraceliFradejas/comparador-seguros-auto-rag) | I retrieve public-document evidence and compare cited answers, abstention, cost and latency. I am expanding evaluation. | `Python` `BM25` `E5` `Qdrant` `OpenAI` `Gemini` |
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -223,6 +251,18 @@ flowchart LR
 ---
 
 ## 🧠 Tech stack
+
+**Data Science & retrieval — skills I am applying in my current master's projects**
+
+- I audit public sources with dates, references and hashes, harmonise categories and document data quality.
+- I analyse seasonality and trend, compare simple baselines with Ridge and exponential smoothing, and use temporal splits to control future-data leakage.
+- I interpret MAE, RMSE, WAPE and bias, preserve frozen model selections and explain empirical uncertainty and scenario assumptions.
+- I extract PDF pages, normalise PDF/HTML/CSV/JSON/Markdown and retain provenance through chunking and metadata.
+- I compare BM25, multilingual E5 embeddings, cosine similarity and reciprocal-rank fusion using local Qdrant collections.
+- I evaluate retrieval separately from generation, check citation identifiers and abstention, and record LLM cost and latency.
+- I use Python, NumPy, pandas, statsmodels, Matplotlib, FastEmbed/ONNX and Qdrant, and explain my processes with Mermaid.
+
+I am developing these skills through measured academic work; I do not present a small development sample or pilot as production validation.
 
 **AI & Agents**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -283,7 +323,8 @@ flowchart LR
 
 ## 🎓 Learning path
 
-- **BigSchool** · Master's programme — final project: KelseTS Maison *(in progress)*.
+- I am studying the **BIG school Master's in Data Science with AI** and developing my two final projects: [vehicle-registration forecasting](https://github.com/AraceliFradejas/prevision-auto-espana-2027) and [insurance-document RAG](https://github.com/AraceliFradejas/comparador-seguros-auto-rag). I have not yet submitted them.
+- I am also developing **KelseTS Maison** as my **BIG school master's project in development with AI**; I distinguish it from my Data Science projects.
 - **Rock The Code** · The Power Tech School — Full-stack master: web design, backend (Node, MongoDB, REST APIs), full-stack JavaScript and React. Final project: KelseTS Cars.
 - **Desarrollador 10X** · Instituto de Inteligencia Artificial — Generative AI applications (April 2025).
 - **GenAI Intensive Course** · Google × Kaggle (2025 Q1).
@@ -294,11 +335,13 @@ flowchart LR
 
 ## 🔬 In the lab
 
+- **Forecasting defence** — I am reviewing my calculations and preparing the presentation and video for my 2027 vehicle-registration project.
+- **RAG evaluation** — I am expanding comparisons, exclusions, numerical limits and unanswerable questions, with an independent test set still to be completed.
 - **Debugging and learning** — developing tAilorCode's reusable skill and interactive Python repair lab.
 - **Skill evaluation** — documenting reproducible repairs and exploratory with/without-skill comparisons, with explicit evidence and limits.
 - **Shipping Maison** — taking KelseTS Maison from a working local version to a public deployment.
-- **LLM comparisons** — OpenAI vs Gemini vs local models (Ollama) on real business use cases.
-- **RAG & semantic search** — LangChain pipelines and vector databases.
+- **LLM comparisons** — I record model-specific cost, latency, abstention and content limitations; I distinguish controlled generation pilots from end-to-end RAG evaluation.
+- **RAG & semantic search** — I compare lexical, vector and hybrid retrieval rather than assuming that one method always wins.
 
 ---
 
