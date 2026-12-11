@@ -5,13 +5,13 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/araceli-fradejas-munoz-transformaciondigital/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/AraceliFradejas)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@araceli.fradejas)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aracelifradejasmunoz2758)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AraceliFradejas)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://rtc-proyecto4-portfolio.vercel.app/)
 
 *"If I quit now, they win."*
 
-[![Current focus](https://img.shields.io/badge/current_focus-Data_Science_%26_RAG-8E75B2?style=flat-square)](#-now-building)
-![Live demos](https://img.shields.io/badge/live_demos-8-2EAD33?style=flat-square)
+[![Data Science milestone](https://img.shields.io/badge/Data_Science_TFM-2_projects_submitted-2EAD33?style=flat-square)](#-recent-milestone--current-work)
+[![RAG demo](https://img.shields.io/badge/RAG_demo-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://comparador-seguros-auto-araceli.streamlit.app)
 ![Languages](https://img.shields.io/badge/docs-ES_·_EN_·_DE-0A66C2?style=flat-square)
 
 </div>
@@ -24,32 +24,34 @@ I work where **business meets technology**. I take real processes apart, underst
 
 I bring **more than 27 years at Línea Directa**, from selling insurance policies to leading strategic projects. Over the last two years I've turned that business perspective into hands-on engineering: from Power Platform agents and generative AI pipelines to full-stack React applications with role-based access, tests, accessibility checks and production deployments.
 
-I am currently applying my **BIG school Master's in Data Science with AI** learning to two motor-insurance-related academic projects: time-series forecasting and evidence-based document retrieval. I use public information only, work in a personal capacity and do not claim employer endorsement.
+I have submitted both final projects for my **BIG school Master's in Data Science with AI**: vehicle-registration forecasting and an evidence-based insurance-document comparator with RAG. I connect my insurance experience with Python, temporal evaluation, retrieval, LLM integration and a public Streamlit application. I use public information only and work in a personal academic capacity. I am awaiting assessment; I do not claim a grade or employer endorsement.
 
 I learn by building — and I document what I build. Most repositories here include a technical report (`MEMORIA.md`), bilingual documentation, real screenshots and an honest record of what was tested and what wasn't.
 
 ---
 
-## 🚀 Now building
+## 🚀 Recent milestone & current work
 
-*I last updated this project status on 29 November 2026.*
+*I last updated this project status on 11 December 2026.*
 
-### My Data Science with AI master's projects · BIG school
+### My Data Science with AI master's projects · BIG school · Submitted
 
-I am currently focusing on two connected projects. I bring my insurance experience to the business questions and use public sources, reproducible calculations and explicit limitations.
+I have completed and submitted both TFM projects, together with my reports, code, notebooks, presentations and video defence. I have finished the submission stage and am awaiting academic assessment.
 
-| My current project | What I have built | Where I am now |
+| My submitted project | What I have built | My delivery |
 |---|---|---|
-| [**1 · Spain vehicle-registration forecast for 2027**](https://github.com/AraceliFradejas/prevision-auto-espana-2027) | I analyse 70 monthly ANFAC reports, harmonise seven propulsion series and compare seasonal baselines, calendar-based Ridge and damped exponential smoothing. I document temporal evaluation, uncertainty and hypothetical insurance scenarios. | I have completed a first technical version, checked 14 tests and prepared a detailed report. I still need my personal review, presentation, video and final submission. |
-| [**2 · Motor-insurance document comparator with RAG**](https://github.com/AraceliFradejas/comparador-seguros-auto-rag) | I ingest five formats, compare BM25, local multilingual E5 embeddings and hybrid retrieval with Qdrant, and generate cited answers with OpenAI and a Gemini fallback. | I have a working command-line prototype, 25 code tests, a controlled 24-call model pilot and a 20-query end-to-end development evaluation. I have documented retrieval failures and an incomplete clause comparison. I still need comparable document selection, broader end-to-end evaluation and an independent test set. |
+| [**1 · Spain vehicle-registration forecast for 2027**](https://github.com/AraceliFradejas/prevision-auto-espana-2027) | I analyse 70 monthly ANFAC reports, harmonise seven propulsion series and compare seasonal baselines, calendar-based Ridge and damped exponential smoothing. I document temporal evaluation, empirical uncertainty and hypothetical economic and insurance scenarios. | I have submitted my complete report, reproducible calculations, guided notebook, presentation and video defence. I document 18 implementation tests and the limits of my forecast. |
+| [**2 · Motor-insurance document comparator with RAG**](https://github.com/AraceliFradejas/comparador-seguros-auto-rag) | I retrieve evidence from public policy documents and generate answers with sources or abstention. My V4 Streamlit app offers questions by product and a visual comparison with a traffic-light table, heatmap and bars. I compare BM25 with E5/Qdrant retrieval and integrate OpenAI with a technical Gemini fallback. | I have submitted my complete report, code, evaluation records, notebooks, presentation and video defence. I document 315 offline code tests, provider failures and remaining semantic-evaluation limits. [I share my public demo here.](https://comparador-seguros-auto-araceli.streamlit.app) |
 
-**What I have learned from the results:** I do not outperform the seasonal baseline on total-market holdout WAPE in project 1 (7.67% versus 6.03%), even though I improve the propulsion-level error measure. In project 2, vector retrieval alone performs worse on my 14 development questions. I preserve these findings and do not present complexity as proof of improvement.
+**What I have learned from the results:** I do not outperform the seasonal baseline on total-market holdout WAPE in my forecasting project (7.67% versus 6.03%), although I reduce propulsion-level absolute error by 7.48%. In my RAG project, I distinguish code tests, retrieval, provider availability and documentary fidelity. I preserve failed cases and do not present a citation or a passing test as proof that an answer is contractually correct.
 
-I forecast **vehicle registrations, not validated policy sales**. I evaluate **public documents, not private insurer data**. I publish bilingual READMEs, real result charts, methods and limitations; I have not deployed these two projects as public web applications.
+I forecast **vehicle registrations, not validated policy sales**. I compare **public documents, not private insurer data**, and my app does not rank the best insurer or recommend a policy. I retain sources, measured results, methods and limitations in both repositories. I document AI assistance and take responsibility for reviewing my work.
 
-**Mi foco actual, en castellano:** estoy trabajando en mis dos TFM de Data Science con IA. En el primero he completado una primera versión técnica y prepararé la defensa y la entrega. En el segundo he construido el prototipo RAG y ampliaré su evaluación antes del cierre. Utilizo exclusivamente información pública y conecto ambos proyectos con mi trayectoria profesional.
+**Mi cierre de etapa, en castellano:** he completado y entregado mis dos TFM de Data Science con IA, con sus memorias, código, notebooks, presentaciones y defensa en vídeo. He conectado mi experiencia de más de 27 años en seguros con la previsión de mercado y la comparación documental de coberturas. La entrega está realizada; la evaluación académica sigue pendiente.
 
-`Python` `Time series` `Ridge` `statsmodels` `Temporal validation` `Matplotlib` `BM25` `E5 embeddings` `Qdrant` `RAG` `OpenAI` `Gemini` `Mermaid`
+[**I demonstrate my RAG comparator →**](https://comparador-seguros-auto-araceli.streamlit.app) · [**I explain my projects on YouTube →**](https://www.youtube.com/@AraceliFradejas)
+
+`Python` `pandas` `NumPy` `Time series` `Ridge` `statsmodels` `Temporal validation` `Matplotlib` `Plotly` `BM25` `E5 embeddings` `Qdrant` `RAG` `OpenAI` `Gemini` `Streamlit` `Jupyter / Colab` `Mermaid`
 
 ### Other projects I continue to develop
 
@@ -218,10 +220,10 @@ flowchart LR
 
 ### 📊 Data Science & BI
 
-| My current master's project | What I do | Stack |
+| My submitted master's project | What I have built | Stack |
 |---|---|---|
-| [**Spain vehicle-registration forecast · 2027**](https://github.com/AraceliFradejas/prevision-auto-espana-2027) | I forecast monthly registrations by propulsion, evaluate time-based holdouts and explain public-data insurance scenarios. I am preparing my defence and submission. | `Python` `Ridge` `statsmodels` `Matplotlib` |
-| [**Motor-insurance comparator · RAG**](https://github.com/AraceliFradejas/comparador-seguros-auto-rag) | I retrieve public-document evidence and compare cited answers, abstention, cost and latency. I am expanding evaluation. | `Python` `BM25` `E5` `Qdrant` `OpenAI` `Gemini` |
+| [**Spain vehicle-registration forecast · 2027**](https://github.com/AraceliFradejas/prevision-auto-espana-2027) | I forecast monthly registrations by propulsion, evaluate temporal holdouts and explain hypothetical economic and insurance scenarios. I have submitted the report, notebook and video defence. | `Python` `Ridge` `statsmodels` `Matplotlib` |
+| [**Motor-insurance comparator · RAG**](https://github.com/AraceliFradejas/comparador-seguros-auto-rag) | I compare public policy documents through cited answers, a traffic-light table and charts in Streamlit. I have submitted V4 with evaluation records and explicit limitations. [I share my demo.](https://comparador-seguros-auto-araceli.streamlit.app) | `Python` `BM25` `E5` `Qdrant` `OpenAI` `Gemini` |
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -252,7 +254,7 @@ flowchart LR
 
 ## 🧠 Tech stack
 
-**Data Science & retrieval — skills I am applying in my current master's projects**
+**Data Science & retrieval — skills I have applied in my submitted master's projects**
 
 - I audit public sources with dates, references and hashes, harmonise categories and document data quality.
 - I analyse seasonality and trend, compare simple baselines with Ridge and exponential smoothing, and use temporal splits to control future-data leakage.
@@ -262,7 +264,7 @@ flowchart LR
 - I evaluate retrieval separately from generation, check citation identifiers and abstention, and record LLM cost and latency.
 - I use Python, NumPy, pandas, statsmodels, Matplotlib, FastEmbed/ONNX and Qdrant, and explain my processes with Mermaid.
 
-I am developing these skills through measured academic work; I do not present a small development sample or pilot as production validation.
+I have applied these skills in my completed academic deliverables and continue to develop them. I distinguish reproducible implementation checks from model accuracy and documentary fidelity; I do not present a small development sample or pilot as production validation.
 
 **AI & Agents**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -323,7 +325,7 @@ I am developing these skills through measured academic work; I do not present a 
 
 ## 🎓 Learning path
 
-- I am studying the **BIG school Master's in Data Science with AI** and developing my two final projects: [vehicle-registration forecasting](https://github.com/AraceliFradejas/prevision-auto-espana-2027) and [insurance-document RAG](https://github.com/AraceliFradejas/comparador-seguros-auto-rag). I have not yet submitted them.
+- I have completed and submitted both final projects for the **BIG school Master's in Data Science with AI**: [vehicle-registration forecasting](https://github.com/AraceliFradejas/prevision-auto-espana-2027) and [insurance-document RAG](https://github.com/AraceliFradejas/comparador-seguros-auto-rag). I am awaiting academic assessment.
 - I am also developing **KelseTS Maison** as my **BIG school master's project in development with AI**; I distinguish it from my Data Science projects.
 - **Rock The Code** · The Power Tech School — Full-stack master: web design, backend (Node, MongoDB, REST APIs), full-stack JavaScript and React. Final project: KelseTS Cars.
 - **Desarrollador 10X** · Instituto de Inteligencia Artificial — Generative AI applications (April 2025).
@@ -335,8 +337,8 @@ I am developing these skills through measured academic work; I do not present a 
 
 ## 🔬 In the lab
 
-- **Forecasting defence** — I am reviewing my calculations and preparing the presentation and video for my 2027 vehicle-registration project.
-- **RAG evaluation** — I am expanding comparisons, exclusions, numerical limits and unanswerable questions, with an independent test set still to be completed.
+- **Forecasting follow-up** — I have submitted my 2027 vehicle-registration project. As a future extension, I would add observations and monitor forecast error and model stability; I do not present that monitoring as an existing production service.
+- **RAG follow-up** — I have submitted the V4 comparator. Independent semantic review, broader clause coverage and provider reliability remain documented improvement opportunities, not completed validations.
 - **Debugging and learning** — developing tAilorCode's reusable skill and interactive Python repair lab.
 - **Skill evaluation** — documenting reproducible repairs and exploratory with/without-skill comparisons, with explicit evidence and limits.
 - **Shipping Maison** — taking KelseTS Maison from a working local version to a public deployment.
@@ -349,7 +351,7 @@ I am developing these skills through measured academic work; I do not present a 
 
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/araceli-fradejas-munoz-transformaciondigital/)
 [![Read my articles](https://img.shields.io/badge/Read_my_articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@araceli.fradejas)
-[![Watch demos](https://img.shields.io/badge/Watch_demos-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aracelifradejasmunoz2758)
+[![Watch demos](https://img.shields.io/badge/Watch_demos-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@AraceliFradejas)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
