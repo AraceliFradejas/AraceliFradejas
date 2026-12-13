@@ -32,7 +32,7 @@ I learn by building — and I document what I build. Most repositories here incl
 
 ## 🚀 Recent milestone & current work
 
-*I last updated this project status on 11 December 2026.*
+*I last updated this project status on 13 December 2026.*
 
 ### My Data Science with AI master's projects · BIG school · Submitted
 
@@ -52,6 +52,19 @@ I forecast **vehicle registrations, not validated policy sales**. I compare **pu
 [**I demonstrate my RAG comparator →**](https://comparador-seguros-auto-araceli.streamlit.app) · [**I explain my projects on YouTube →**](https://www.youtube.com/@AraceliFradejas)
 
 `Python` `pandas` `NumPy` `Time series` `Ridge` `statsmodels` `Temporal validation` `Matplotlib` `Plotly` `BM25` `E5 embeddings` `Qdrant` `RAG` `OpenAI` `Gemini` `Streamlit` `Jupyter / Colab` `Mermaid`
+
+### 🎬 Upcoming projects · tAilor AI Lab · Christmas 2026 / January 2027
+
+I am planning two complementary personal research and engineering projects alongside my EBIS Master's in Agentic AI Automation Engineering. Both are currently at the design and experimentation stage; the proposed capabilities are not yet implemented or validated.
+
+| Project | Planned scope | Technologies to explore |
+|---|---|---|
+| [**tAilorStudio V2**](https://github.com/AraceliFradejas/Videos-con-avatares) | Evolve my existing avatar-video workflow into an agentic audiovisual production studio: storyboards, reusable skills, programmatic animation, voice, rendering and human approval. | Codex, OpenAI Agents SDK, Remotion, GSAP, HyperFrames, FFmpeg |
+| **tAilorAvatar V1** | Independent digital-human and character lab: photorealistic, comic, anime and stylised 3D avatars, persistent identity, authorised voice synthesis, facial animation and lip sync. | ImageGen, ComfyUI, LivePortrait, MuseTalk, Blender, ElevenLabs |
+
+Both projects will explore model and provider comparisons, evaluation, traceability, cost controls and human oversight. The aim is to document reproducible experiments, limitations and demonstrable results rather than claim production readiness.
+
+*From idea to screen. Powered by agents. Directed by humans.*
 
 ### Other projects I continue to develop
 
@@ -336,6 +349,9 @@ I have applied these skills in my completed academic deliverables and continue t
 ---
 
 ## 🔬 In the lab
+
+- **tAilorStudio V2 (planned)** — agentic audiovisual orchestration and video as code.
+- **tAilorAvatar V1 (planned)** — multi-style character generation, identity consistency and animation experiments.
 
 - **Forecasting follow-up** — I have submitted my 2027 vehicle-registration project. As a future extension, I would add observations and monitor forecast error and model stability; I do not present that monitoring as an existing production service.
 - **RAG follow-up** — I have submitted the V4 comparator. Independent semantic review, broader clause coverage and provider reliability remain documented improvement opportunities, not completed validations.
